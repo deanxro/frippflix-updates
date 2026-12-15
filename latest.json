@@ -1,16 +1,21 @@
 {
   "schemaVersion": 1,
   "appId": "com.dean.plexfiretv",
-  "versionName": "0.0.0",
-  "versionCode": 0,
-  "releaseTag": "",
-  "releaseUrl": "",
-  "apkUrl": "",
+  "versionName": "0.8.5.1",
+  "versionCode": 48,
+  "releaseTag": "v0.8.5.1",
+  "releaseUrl": "https://github.com/deanxro/frippflix-updates/releases/tag/v0.8.5.1",
+  "apkUrl": "https://github.com/deanxro/frippflix-updates/releases/download/v0.8.5.1/Frippflix.apk",
   "apkFileName": "Frippflix.apk",
-  "sha256": "",
+  "sha256": "d6e8eab2e061a5c167c615ab61b9ff3d8707aadc4535d0cc171a0e478ceab649",
   "minimumSupportedVersionCode": 1,
   "mandatory": false,
   "releaseNotes": [
-    "Update channel initialised. No APK release published yet."
+    "Strengthened Plex connection security by requiring HTTPS.",
+    "Removed Plex authentication tokens from generated media and image URLs.",
+    "Improved credential protection using Android Keystore-backed encryption.",
+    "Excluded sensitive app preferences from Android backups and device transfers.",
+    "Migrated the update client to the Frippflix Cloudflare update service.",
+    "Retained SHA-256 verification before APK installation."
   ]
 }
